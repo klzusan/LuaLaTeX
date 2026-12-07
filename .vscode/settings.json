@@ -1,0 +1,51 @@
+{
+  // 保存時のみ自動ビルド
+  "latex-workshop.latex.autoBuild.run": "onSave",
+
+  // PDF を VS Code 内のタブで開く
+  "latex-workshop.view.pdf.viewer": "tab",
+
+  // 生成物（PDF・中間ファイル）の出力先
+  "latex-workshop.latex.outDir": "%WORKSPACE_FOLDER%/latex_out",
+
+  // ビルド成功時に自動で一時ファイルを削除する
+  "latex-workshop.latex.autoClean.run": "onSucceeded",
+  // clean.fileTypes の一覧に従って削除する（デフォルトの "command" だと SyncTeX ファイルまで消えるため）
+  "latex-workshop.latex.clean.method": "glob",
+  "latex-workshop.latex.clean.fileTypes": [
+    "*.aux",
+    "*.bbl",
+    "*.blg",
+    "*.fdb_latexmk",
+    "*.fls",
+    "*.log",
+    "*.out",
+    "*.toc",
+    "*.bcf",
+    "*.run.xml"
+  ],
+
+  // ビルドレシピとツール定義
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "latexmk (LuaLaTeX)",
+      "tools": ["latexmk-lualatex"]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk-lualatex",
+      "command": "latexmk",
+      "args": [
+        "-r",
+        "%WORKSPACE_FOLDER%/.latexmkrc",
+        "-outdir=%OUTDIR%",
+        "%DOC%"
+      ]
+    }
+  ],
+
+  // パッケージ補完を有効化
+  "latex-workshop.intellisense.package.enabled": true
+}
