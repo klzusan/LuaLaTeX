@@ -13,10 +13,11 @@ VS Code + LaTeX Workshop + LuaLaTeX で日本語論文を執筆するための�
 
 ## 使い方
 
-1. 画面右上の「Use this template」ボタンを押し，「Create new repository」を押す
-2. VS Code で **クローンしたフォルダごと** 開く（`.tex` 単体で開くと `.vscode/settings.json` が読み込まれません）
-3. 右下に推奨拡張機能の通知が出たら **LaTeX Workshop** をインストールする
-4. `main.tex` を開いて保存（`Cmd + S` / `Ctrl + S`）すると自動でビルドされ、`latex_out/main.pdf` が生成される
+1. 画面右上の「Use this template」ボタンを押し，「Create a new repository」を押す
+2. コピーしたリポジトリを自分のPCに `git clone` する
+3. VS Code で **クローンしたフォルダごと** 開く（`.tex` 単体で開くと `.vscode/settings.json` が読み込まれません）
+4. 右下に推奨拡張機能の通知が出たら **LaTeX Workshop** をインストールする
+5. srcフォルダ内の `main.tex` を開いて保存（`Cmd + S` / `Ctrl + S`）すると自動でビルドされ、`latex_out/main.pdf` が生成される
 
 ## 主なショートカット
 
