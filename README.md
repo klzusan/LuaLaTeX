@@ -1,6 +1,6 @@
 # LaTeX (LuaLaTeX + VS Code) テンプレート
 
-VS Code + LaTeX Workshop + LuaLaTeX で日本語論文を執筆するための環境構成です。\r
+VS Code + LaTeX Workshop + LuaLaTeX で日本語論文を執筆するための環境構成です。<br>
 Moodleの [情報工学 修士論文・卒業研究報告書](https://moodle.cis.kit.ac.jp/course/view.php?id=55757) をベースとしています．リンク切れの場合は各自Moodleで探してください．
 
 ## 前提環境
